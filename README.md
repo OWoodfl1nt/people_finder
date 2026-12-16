@@ -1,11 +1,14 @@
 # people_finder
 
-Hi all, I am from London, I like taking photos and open source projects. 
+Hi everyone!
 
-Follow me on twitter: @OWoodflint
+I'm Oliver Woodflint, currently based in London.
 
-This project is a new social network for taking photos in your home town.
+I enjoy travelling, photography and discovering new places. I occasionally share pictures and updates about my daily life online.
 
-Project starting soon! Email me if you want to help out: OWoodflint@gmail.com
+You can find me on Twitter: @OWoodflint
 
+For any questions or just to get in touch, feel free to email me: OWoodflint@gmail.com
+
+You can also visit my personal website:
 https://oliverwoodflint.wordpress.com/
